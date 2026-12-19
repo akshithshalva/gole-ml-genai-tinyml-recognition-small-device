@@ -1,0 +1,35 @@
+data/
+artifacts/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+.ipynb_checkpoints/
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+# Dataset
+data/
+*.zip
+# Node dependencies
+node_modules/
+# Generated model artifacts
+artifacts*/
+*.keras
+*.h5
+*.tflite
+*.weights.h5
+# Experiment outputs
+results/*
+!results/.gitkeep
+# Environment secrets
+.env
+.env.*
+!.env.example
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

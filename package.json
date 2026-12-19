@@ -1,0 +1,20 @@
+{
+  "name": "gole-ml-genai-tinyml-recognition-small-device",
+  "version": "1.0.0",
+  "description": "**Status: research implementation in progress — not a verified device deployment.**",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@esetu-solutions/gole-number-system-fonts": "^1.0.2"
+  }
+}
